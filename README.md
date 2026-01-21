@@ -3,7 +3,7 @@
 ### Acknowledgments
 The Python code is from the short course "Nvidia's NeMo Agent Toolkit: Making Agents Reliable" on DeepLearning.AI. The course content is available for free, while the certificate and graded assessments require a paid subscription.  
 For more details, visit:  
-<>
+<https://learn.deeplearning.ai/courses/nvidia-nat-making-agents-reliable/information>
 
 ### Description
 This repository contains only Python code from my practice after each lesson.  

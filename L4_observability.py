@@ -53,17 +53,27 @@ queries = ["What is the warming rate for Canada?",
             "Which country has the most weather stations in our data?"]
 
 ## ------------------------------------------------------ ##
+config_file_path = "climate_analyzer/src/climate_analyzer/configs/config.yml"
+
 for query in queries:
     print(f"\nRunning: {query}")
-    !nat run --config_file climate_analyzer/src/climate_analyzer/configs/config.yml --input "$query"
+    # !nat run --config_file {config_file_path} --input "$query"
+    # subprocess.run(f'nat run --config_file {config_file_path} --input "{query}"', shell = True,
+    #                 check = True)
+    subprocess.run(["nat", "run", "--config_file", config_file_path, "--input", query],
+                    check = True)
     print("-" * 60)
 
 ## ------------------------------------------------------ ##
-config_file = "climate_analyzer/src/climate_analyzer/configs/config_updated.yml"
+config_updated_file_path = "climate_analyzer/src/climate_analyzer/configs/config_updated.yml"
 
 for query in queries:
     print(f"\nRunning: {query}")
-    !nat run --config_file {config_file} --input "{query}"
+    # !nat run --config_file {config_updated_file_path} --input "{query}"
+    # subprocess.run(f'nat run --config_file {config_updated_file_path} --input "{query}"',
+    #                 shell = True, check = True)
+    subprocess.run(["nat", "run", "--config_file", config_updated_file_path, "--input", query],
+                    check = True)
     print("-" * 60)
 
 ## ------------------------------------------------------ ##
